@@ -1,0 +1,7 @@
+愚者ぬぬの占い屋さん Ver.0.3.0
+カード原画：Pamela Colman Smith / Arthur Edward Waite, Rider–Waite–Smith Tarot (1909)
+Wikimedia Commons の Pam-A スキャン（TaionWC がまとめた78枚）を使用。
+https://commons.wikimedia.org/wiki/Category:Rider-Waite-Smith_tarot_deck_(TaionWC)
+原画はパブリックドメイン。取得した250px画像をJPEGに再保存し、オフラインで動くようにassets.jsに同梱。
+カード裏面・画面デザインは本ツール用の独自デザイン。
+伝統占術には複数の流派・配置があるため、収録版は一例。名称や配置は複製して編集可能。
